@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EGATOR - Admin Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="st.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- Left Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-top">
+            <div class="atop">
+                <div class="logo">
+                    <div class="logo-icon">E</div>
+                    <h2>EGA<span class="tor">TOR</span></h2>
+                </div>
+                <span class="material-symbols-outlined close" id="close-btn">close</span>
+            </div>
+
+            <div class="sidebar-nav">
+                <div class="box active">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <h4>Dashboard</h4>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-user-group"></i>
+                    <h4>Customers</h4>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <h4>Orders</h4>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-arrow-trend-up"></i>
+                    <h4>Analytics</h4>
+                </div>
+                <div class="box">
+                    <i class="fa-regular fa-envelope"></i>
+                    <h4>Messages</h4>
+                    <span class="notification">4</span>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-box"></i>
+                    <h4>Products</h4>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-file-circle-exclamation"></i>
+                    <h4>Reports</h4>
+                </div>
+                <div class="box">
+                    <i class="fa-solid fa-gear"></i>
+                    <h4>Settings</h4>
+                </div>
+                <div class="box" id="add-product-nav">
+                    <i class="fa-solid fa-plus"></i>
+                    <h4>Add Product</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="box logout">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <h4>Log-out</h4>
+        </div>
+    </aside>
+
+    <!-- Center Main Dashboard -->
+    <main>
+        <div class="main-header">
+            <div class="header-left">
+                <button class="menu-toggle" id="menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div>
+                    <h1>Dashboard</h1>
+                    <p class="welcome-text">Welcome back, Admin! Here's what's happening today.</p>
+                </div>
+            </div>
+
+            <div class="header-right">
+                <div class="date-wrapper">
+                    <input type="date" id="dashboard-date" class="date">
+                </div>
+                <button class="theme-toggler" id="theme-btn" title="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon" id="theme-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- KPI Cards -->
+        <div class="insights">
+            <!-- Card 1: Total Sales (81%) -->
+            <div class="kpi-card sales">
+                <div class="card-top">
+                    <div class="icon">
+                        <i class="fa-solid fa-sack-dollar"></i>
+                    </div>
+                    <span class="status">+12.5%</span>
+                </div>
+
+                <div class="card-content">
+                    <div class="sales-info">
+                        <span class="title">Total Sales</span>
+                        <h1>$25,000</h1>
+                        <p class="subtitle">
+                            <i class="fa-solid fa-arrow-up"></i>
+                            8.2% <span>vs last month</span>
+                        </p>
+                    </div>
+
+                    <div class="progress">
+                        <svg viewBox="0 0 100 100">
+                            <circle class="bg-circle" cx="50" cy="50" r="42"></circle>
+                            <circle class="progress-circle" cx="50" cy="50" r="42" style="stroke-dashoffset: 50;"></circle>
+                        </svg>
+                        <div class="number">
+                            <h3>81%</h3>
+                            <span>Target</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <span><i class="fa-regular fa-clock"></i> Last 24 hours</span>
+                    <i class="fa-solid fa-ellipsis"></i>
+                </div>
+            </div>
+
+            <!-- Card 2: Total Expenses (67%) -->
+            <div class="kpi-card expenses">
+                <div class="card-top">
+                    <div class="icon">
+                        <i class="fa-solid fa-receipt"></i>
+                    </div>
+                    <span class="status">+5.6%</span>
+                </div>
+
+                <div class="card-content">
+                    <div class="sales-info">
+                        <span class="title">Total Expenses</span>
+                        <h1>$15,030</h1>
+                        <p class="subtitle">
+                            <i class="fa-solid fa-arrow-up"></i>
+                            5.6% <span>vs last month</span>
+                        </p>
+                    </div>
+
+                    <div class="progress">
+                        <svg viewBox="0 0 100 100">
+                            <circle class="bg-circle" cx="50" cy="50" r="42"></circle>
+                            <circle class="progress-circle" cx="50" cy="50" r="42" style="stroke-dashoffset: 87;"></circle>
+                        </svg>
+                        <div class="number">
+                            <h3>67%</h3>
+                            <span>Budget</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <span><i class="fa-regular fa-clock"></i> Last 24 hours</span>
+                    <i class="fa-solid fa-ellipsis"></i>
+                </div>
+            </div>
+
+            <!-- Card 3: Total Profit (71%) -->
+            <div class="kpi-card profit">
+                <div class="card-top">
+                    <div class="icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <span class="status">+10.5%</span>
+                </div>
+
+                <div class="card-content">
+                    <div class="sales-info">
+                        <span class="title">Total Profit</span>
+                        <h1>$10,364</h1>
+                        <p class="subtitle">
+                            <i class="fa-solid fa-arrow-up"></i>
+                            8.2% <span>vs last month</span>
+                        </p>
+                    </div>
+
+                    <div class="progress">
+                        <svg viewBox="0 0 100 100">
+                            <circle class="bg-circle" cx="50" cy="50" r="42"></circle>
+                            <circle class="progress-circle" cx="50" cy="50" r="42" style="stroke-dashoffset: 76;"></circle>
+                        </svg>
+                        <div class="number">
+                            <h3>71%</h3>
+                            <span>Target</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-footer">
+                    <span><i class="fa-regular fa-clock"></i> Last 24 hours</span>
+                    <i class="fa-solid fa-ellipsis"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Orders Table -->
+        <section class="recent-orders">
+            <div class="orders-header">
+                <div>
+                    <h2>Recent Orders</h2>
+                    <p>Manage and track your latest customer orders</p>
+                </div>
+                <button class="view-all" id="open-add-modal">+ Add Order</button>
+            </div>
+
+            <div class="table-container">
+                <table id="orders-table">
+                    <thead>
+                        <tr>
+                            <th>Product Name</th>
+                            <th>Order ID</th>
+                            <th>Payment</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="product">
+                                    <div class="product-icon">🎧</div>
+                                    <span>Wireless Headphone</span>
+                                </div>
+                            </td>
+                            <td>#ORD-1024</td>
+                            <td>$120.00</td>
+                            <td><span class="badge paid">Paid</span></td>
+                            <td><button class="details-btn" onclick="showDetails('Wireless Headphone', '#ORD-1024', '$120.00', 'Paid', '2 mins ago')">Details</button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="product">
+                                    <div class="product-icon">⌚</div>
+                                    <span>Smart Watch</span>
+                                </div>
+                            </td>
+                            <td>#ORD-1025</td>
+                            <td>$250.00</td>
+                            <td><span class="badge pending">Pending</span></td>
+                            <td><button class="details-btn" onclick="showDetails('Smart Watch', '#ORD-1025', '$250.00', 'Pending', '15 mins ago')">Details</button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="product">
+                                    <div class="product-icon">📱</div>
+                                    <span>iPhone 15 Pro</span>
+                                </div>
+                            </td>
+                            <td>#ORD-1026</td>
+                            <td>$899.00</td>
+                            <td><span class="badge paid">Paid</span></td>
+                            <td><button class="details-btn" onclick="showDetails('iPhone 15 Pro', '#ORD-1026', '$899.00', 'Paid', '1 hour ago')">Details</button></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="product">
+                                    <div class="product-icon">💻</div>
+                                    <span>MacBook Air M3</span>
+                                </div>
+                            </td>
+                            <td>#ORD-1027</td>
+                            <td>$1,100.00</td>
+                            <td><span class="badge failed">Failed</span></td>
+                            <td><button class="details-btn" onclick="showDetails('MacBook Air M3', '#ORD-1027', '$1,100.00', 'Failed', '3 hours ago')">Details</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Right Panel: Analytics & Updates -->
+    <aside class="right-panel">
+        <div class="profile-bar">
+            <div class="profile-info">
+                <p>Hey, <b>Admin</b></p>
+                <small>Super Administrator</small>
+            </div>
+            <div class="profile-avatar">AD</div>
+        </div>
+
+        <div class="sidebar-menu">
+            <div class="menu-heading">
+                <h3>ANALYTICS & UPDATES</h3>
+            </div>
+
+            <div class="menu-item active">
+                <div class="menu-icon">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                </div>
+                <div class="menu-text">
+                    <h4>Recent Updates</h4>
+                    <p>Check your latest activities</p>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <div class="menu-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <div class="menu-text">
+                    <h4>Sales Analytics</h4>
+                    <p>Track your business performance</p>
+                </div>
+            </div>
+
+            <!-- Live Activity Feed -->
+            <div class="activity-card">
+                <h4>Live Activity</h4>
+                <div class="activity-item">
+                    <span class="dot green"></span>
+                    <div>
+                        <p><b>Rahim Ahmed</b> purchased Wireless Headphone</p>
+                        <small>2 minutes ago</small>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <span class="dot orange"></span>
+                    <div>
+                        <p><b>Nusrat Jahan</b> placed a pending order</p>
+                        <small>15 minutes ago</small>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <span class="dot purple"></span>
+                    <div>
+                        <p><b>Tanvir Hasan</b> upgraded to Pro Plan</p>
+                        <small>1 hour ago</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+</div>
+
+<!-- Order Details Modal -->
+<div class="modal-overlay" id="details-modal">
+    <div class="modal-box">
+        <div class="modal-header">
+            <h3>Order Summary</h3>
+            <span class="close-modal" id="close-details">&times;</span>
+        </div>
+        <div class="modal-body" id="modal-content"></div>
+    </div>
+</div>
+
+<!-- Add Order Modal -->
+<div class="modal-overlay" id="add-modal">
+    <div class="modal-box">
+        <div class="modal-header">
+            <h3>Add New Order</h3>
+            <span class="close-modal" id="close-add">&times;</span>
+        </div>
+        <form id="add-order-form" class="modal-form">
+            <label>Product Name</label>
+            <input type="text" id="prod-name" placeholder="e.g. Mechanical Keyboard" required>
+            
+            <label>Price ($)</label>
+            <input type="number" id="prod-price" placeholder="e.g. 149" required>
+            
+            <label>Payment Status</label>
+            <select id="prod-status">
+                <option value="Paid">Paid</option>
+                <option value="Pending">Pending</option>
+                <option value="Failed">Failed</option>
+            </select>
+            
+            <button type="submit" class="submit-btn">Save Order</button>
+        </form>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
